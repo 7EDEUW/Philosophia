@@ -1,0 +1,1535 @@
+{
+  "version": 1,
+  "profiles": [
+    [
+      "Sokrates",
+      "469–399 v. Chr.",
+      "Antike · Ethik",
+      "Athenischer Philosoph, der durch kritische Gespräche nach begründetem Wissen und einem guten Leben fragte. Er hinterließ keine eigenen Schriften.",
+      "Platons Apologie; Kriton",
+      "Selbstprüfung und die Einsicht in die Grenzen des eigenen Wissens."
+    ],
+    [
+      "Platon",
+      "427–347 v. Chr. (ca.)",
+      "Antike · Ideenlehre",
+      "Schüler des Sokrates und Gründer der Akademie in Athen. Seine Dialoge behandeln Wissen, Gerechtigkeit und die Struktur der Wirklichkeit.",
+      "Politeia; Phaidon; Symposion",
+      "Unterscheidung zwischen sinnlich wahrnehmbarer Welt und intelligiblen Formen."
+    ],
+    [
+      "Aristoteles",
+      "384–322 v. Chr.",
+      "Antike · Tugendethik",
+      "Schüler Platons und Begründer des Lykeions. Er untersuchte Logik, Natur, Politik und Ethik systematisch.",
+      "Nikomachische Ethik; Metaphysik; Politik",
+      "Ein gelingendes Leben durch vernünftiges Handeln und eingeübte Tugenden."
+    ],
+    [
+      "Epiktet",
+      "ca. 50–135",
+      "Antike · Stoa",
+      "Ehemals versklavter Lehrer der stoischen Philosophie. Seine Lehren wurden von Arrian aufgezeichnet.",
+      "Handbüchlein; Lehrgespräche",
+      "Unterscheidung zwischen dem, was in unserer Macht liegt, und dem, was nicht in unserer Macht liegt."
+    ],
+    [
+      "Seneca",
+      "ca. 4 v. Chr.–65",
+      "Antike · Stoa",
+      "Römischer Schriftsteller, Philosoph und Politiker. Seine Schriften verbinden stoische Ethik mit Fragen des Alltags.",
+      "Briefe an Lucilius; Über die Kürze des Lebens",
+      "Bewusster Umgang mit Zeit, Affekten und äußeren Umständen."
+    ],
+    [
+      "Mark Aurel",
+      "121–180",
+      "Antike · Stoa",
+      "Römischer Kaiser, dessen persönliche philosophische Aufzeichnungen als Selbstbetrachtungen bekannt sind.",
+      "Selbstbetrachtungen",
+      "Pflicht, Selbstdisziplin und die Einordnung des eigenen Lebens in die Natur."
+    ],
+    [
+      "René Descartes",
+      "1596–1650",
+      "Neuzeit · Rationalismus",
+      "Französischer Philosoph und Mathematiker. Er suchte einen sicheren Ausgangspunkt für Erkenntnis durch methodischen Zweifel.",
+      "Meditationen; Discours de la méthode",
+      "Die Gewissheit des eigenen Denkens als Ausgangspunkt der Erkenntnis."
+    ],
+    [
+      "Baruch de Spinoza",
+      "1632–1677",
+      "Neuzeit · Rationalismus",
+      "Niederländischer Philosoph, der Natur, Geist und Freiheit in einem einheitlichen System untersuchte.",
+      "Ethik; Theologisch-politischer Traktat",
+      "Freiheit durch das Verstehen notwendiger Zusammenhänge."
+    ],
+    [
+      "Jean-Jacques Rousseau",
+      "1712–1778",
+      "Aufklärung · Politische Philosophie",
+      "Genfer Philosoph und Schriftsteller, der über Erziehung, Ungleichheit und politische Legitimität schrieb.",
+      "Vom Gesellschaftsvertrag; Émile",
+      "Das Verhältnis von individueller Freiheit und gemeinsamem politischem Willen."
+    ],
+    [
+      "Immanuel Kant",
+      "1724–1804",
+      "Aufklärung · Kritische Philosophie",
+      "Philosoph aus Königsberg. Seine kritische Philosophie untersucht Bedingungen und Grenzen menschlicher Erkenntnis sowie moralischer Autonomie.",
+      "Kritik der reinen Vernunft; Grundlegung zur Metaphysik der Sitten",
+      "Selbstständiges Denken, Pflicht und Achtung vor Personen als Selbstzwecken."
+    ],
+    [
+      "Arthur Schopenhauer",
+      "1788–1860",
+      "19. Jahrhundert · Willensmetaphysik",
+      "Deutscher Philosoph, der die Welt als Vorstellung und als Ausdruck eines rastlosen Willens deutete.",
+      "Die Welt als Wille und Vorstellung; Parerga und Paralipomena",
+      "Leiden, Mitleid und die zeitweilige Befreiung vom Wollen."
+    ],
+    [
+      "Søren Kierkegaard",
+      "1813–1855",
+      "19. Jahrhundert · Existenzphilosophie",
+      "Dänischer Autor, der individuelle Existenz, Entscheidung, Angst und Glauben untersuchte.",
+      "Entweder – Oder; Furcht und Zittern",
+      "Die persönliche Verantwortung für das eigene Leben und seine Entscheidungen."
+    ],
+    [
+      "Karl Marx",
+      "1818–1883",
+      "19. Jahrhundert · Gesellschaftskritik",
+      "Philosoph und Ökonom, der gesellschaftliche Verhältnisse, Arbeit und kapitalistische Produktionsweisen analysierte.",
+      "Das Kapital; Thesen über Feuerbach",
+      "Materielle Lebensbedingungen und gesellschaftliche Praxis."
+    ],
+    [
+      "Friedrich Nietzsche",
+      "1844–1900",
+      "19. Jahrhundert · Moralkritik",
+      "Deutscher Philosoph, der traditionelle Moral, Religion und kulturelle Wertvorstellungen kritisch untersuchte.",
+      "Also sprach Zarathustra; Jenseits von Gut und Böse",
+      "Selbstüberwindung und die kritische Prüfung überlieferter Werte."
+    ],
+    [
+      "Ludwig Wittgenstein",
+      "1889–1951",
+      "20. Jahrhundert · Sprachphilosophie",
+      "Österreichisch-britischer Philosoph, dessen frühe und späte Arbeiten unterschiedliche Zugänge zu Sprache und Bedeutung entwickeln.",
+      "Tractatus logico-philosophicus; Philosophische Untersuchungen",
+      "Die Rolle der Sprache bei philosophischen Problemen."
+    ],
+    [
+      "David Hume",
+      "1711–1776",
+      "Aufklärung · Empirismus",
+      "Schottischer Philosoph, der menschliche Erkenntnis, Gefühle und Kausalität untersuchte.",
+      "Eine Untersuchung über den menschlichen Verstand; Traktat über die menschliche Natur",
+      "Erfahrung und Gewohnheit als Grundlagen vieler Überzeugungen."
+    ],
+    [
+      "Epikur",
+      "341–270 v. Chr.",
+      "Antike · Epikureismus",
+      "Gründer einer philosophischen Gemeinschaft in Athen, die ein maßvolles und angstfreies Leben anstrebte.",
+      "Brief an Menoikeus; Hauptlehrsätze",
+      "Freundschaft, Besonnenheit und Freiheit von unnötigen Ängsten."
+    ],
+    [
+      "Heraklit",
+      "ca. 540–480 v. Chr.",
+      "Vorsokratik · Naturphilosophie",
+      "Philosoph aus Ephesos, dessen Gedanken in Fragmenten überliefert sind.",
+      "Fragmente",
+      "Wandel und Zusammenhang der Gegensätze."
+    ],
+    [
+      "Georg Wilhelm Friedrich Hegel",
+      "1770–1831",
+      "Deutscher Idealismus",
+      "Deutscher Philosoph, der die Entwicklung von Denken, Geschichte und Freiheit systematisch untersuchte.",
+      "Phänomenologie des Geistes; Wissenschaft der Logik",
+      "Entwicklung von Begriffen und Freiheit in geschichtlichen Zusammenhängen."
+    ],
+    [
+      "Konfuzius",
+      "551–479 v. Chr.",
+      "Chinesische Philosophie · Konfuzianismus",
+      "Chinesischer Lehrer, dessen Gespräche von Schülern überliefert wurden.",
+      "Lunyu (Gespräche)",
+      "Menschlichkeit, Bildung und verantwortliches Handeln."
+    ],
+    [
+      "Mengzi",
+      "ca. 372–289 v. Chr.",
+      "Chinesische Philosophie · Konfuzianismus",
+      "Entwickelte die konfuzianische Ethik weiter.",
+      "Mengzi",
+      "Moralische Anlagen des Menschen und gerechte Herrschaft."
+    ],
+    [
+      "Laozi",
+      "Datierung unsicher",
+      "Chinesische Philosophie · Daoismus",
+      "Traditioneller Verfasser des Daodejing; historische Identität ungeklärt.",
+      "Daodejing",
+      "Handeln ohne Zwang und Orientierung am Dao."
+    ],
+    [
+      "Zhuangzi",
+      "4. Jahrhundert v. Chr.",
+      "Chinesische Philosophie · Daoismus",
+      "Chinesischer Denker, nach dem eine Sammlung philosophischer Texte benannt ist.",
+      "Zhuangzi",
+      "Perspektivenwechsel und Freiheit von starren Unterscheidungen."
+    ],
+    [
+      "Nāgārjuna",
+      "ca. 2.–3. Jahrhundert",
+      "Indische Philosophie · Madhyamaka",
+      "Buddhistischer Denker und zentraler Vertreter des Mittleren Weges.",
+      "Mūlamadhyamakakārikā",
+      "Abhängiges Entstehen und Leerheit."
+    ],
+    [
+      "Hypatia",
+      "ca. 350–415",
+      "Spätantike · Neuplatonismus",
+      "Lehrte Mathematik und Philosophie in Alexandria. Eigene philosophische Schriften sind nicht erhalten.",
+      "Mathematische Kommentare (Überlieferung unsicher)",
+      "Neuplatonische Bildung und mathematische Erkenntnis."
+    ],
+    [
+      "Plotin",
+      "204/205–270",
+      "Spätantike · Neuplatonismus",
+      "Lehrte in Rom; Porphyrios ordnete seine Schriften.",
+      "Enneaden",
+      "Das Eine, Geist und Seele."
+    ],
+    [
+      "Augustinus",
+      "354–430",
+      "Spätantike · Christliche Philosophie",
+      "Bischof von Hippo und einflussreicher christlicher Denker.",
+      "Confessiones; De civitate Dei",
+      "Zeit, Erinnerung und Wille."
+    ],
+    [
+      "Avicenna",
+      "980–1037",
+      "Mittelalter · Islamische Philosophie",
+      "Persischer Philosoph und Arzt.",
+      "Buch der Heilung; Kanon der Medizin",
+      "Unterscheidung von Wesen und Existenz."
+    ],
+    [
+      "Al-Ghazālī",
+      "1058–1111",
+      "Mittelalter · Islamische Philosophie",
+      "Theologe und Denker, der philosophische Argumente kritisch prüfte.",
+      "Die Inkohärenz der Philosophen",
+      "Grenzen metaphysischer Beweise und religiöse Erkenntnis."
+    ],
+    [
+      "Averroes",
+      "1126–1198",
+      "Mittelalter · Islamische Philosophie",
+      "Andalusischer Philosoph, Jurist und Aristoteles-Kommentator.",
+      "Entscheidende Abhandlung",
+      "Verhältnis von Vernunft und Offenbarung."
+    ],
+    [
+      "Maimonides",
+      "1138–1204",
+      "Mittelalter · Jüdische Philosophie",
+      "Jüdischer Gelehrter, Arzt und Philosoph.",
+      "Führer der Unschlüssigen",
+      "Vernunft, religiöse Sprache und Gesetz."
+    ],
+    [
+      "Thomas von Aquin",
+      "1225–1274",
+      "Mittelalter · Scholastik",
+      "Dominikanischer Theologe und Philosoph.",
+      "Summa theologiae; Summa contra gentiles",
+      "Verhältnis von Glauben, Vernunft und Naturrecht."
+    ],
+    [
+      "Christine de Pizan",
+      "1364–ca. 1430",
+      "Spätmittelalter · Politisches Denken",
+      "Schriftstellerin, die sich gegen abwertende Darstellungen von Frauen wandte.",
+      "Das Buch von der Stadt der Frauen",
+      "Bildung, Gerechtigkeit und gesellschaftliche Stellung der Frauen."
+    ],
+    [
+      "Niccolò Machiavelli",
+      "1469–1527",
+      "Renaissance · Politische Philosophie",
+      "Florentiner Diplomat und politischer Schriftsteller.",
+      "Der Fürst; Discorsi",
+      "Macht, republikanische Freiheit und politische Institutionen."
+    ],
+    [
+      "Michel de Montaigne",
+      "1533–1592",
+      "Renaissance · Skeptizismus",
+      "Französischer Autor, der persönliche Erfahrung philosophisch reflektierte.",
+      "Essais",
+      "Selbstbeobachtung, Zweifel und menschliche Vielfalt."
+    ],
+    [
+      "Francis Bacon",
+      "1561–1626",
+      "Neuzeit · Wissenschaftsphilosophie",
+      "Englischer Philosoph und Staatsmann.",
+      "Novum Organum",
+      "Methodische Erfahrung und Kritik an Denkvorurteilen."
+    ],
+    [
+      "Thomas Hobbes",
+      "1588–1679",
+      "Neuzeit · Politische Philosophie",
+      "Englischer Philosoph, der staatliche Autorität aus einem Vertrag erklärte.",
+      "Leviathan",
+      "Sicherheit, Konflikt und politische Legitimität."
+    ],
+    [
+      "Blaise Pascal",
+      "1623–1662",
+      "Neuzeit · Religionsphilosophie",
+      "Französischer Mathematiker und Schriftsteller.",
+      "Pensées",
+      "Grenzen der Vernunft und menschliche Endlichkeit."
+    ],
+    [
+      "John Locke",
+      "1632–1704",
+      "Neuzeit · Empirismus",
+      "Englischer Philosoph der Erkenntnis und politischen Freiheit.",
+      "Essay concerning Human Understanding; Two Treatises of Government",
+      "Erfahrung, Rechte und Zustimmung."
+    ],
+    [
+      "Gottfried Wilhelm Leibniz",
+      "1646–1716",
+      "Neuzeit · Rationalismus",
+      "Philosoph, Mathematiker und Universalgelehrter.",
+      "Monadologie; Theodizee",
+      "Monaden und der Satz vom zureichenden Grund."
+    ],
+    [
+      "Émilie du Châtelet",
+      "1706–1749",
+      "Aufklärung · Naturphilosophie",
+      "Französische Naturphilosophin und Übersetzerin Newtons.",
+      "Institutions de physique",
+      "Verhältnis von mathematischer Physik und Metaphysik."
+    ],
+    [
+      "Mary Wollstonecraft",
+      "1759–1797",
+      "Aufklärung · Feministische Philosophie",
+      "Britische Schriftstellerin und Kritikerin ungleicher Bildungschancen.",
+      "A Vindication of the Rights of Woman",
+      "Gleiche Bildung und moralische Selbstständigkeit."
+    ],
+    [
+      "John Stuart Mill",
+      "1806–1873",
+      "19. Jahrhundert · Utilitarismus",
+      "Britischer Philosoph und politischer Ökonom.",
+      "On Liberty; Utilitarianism",
+      "Freiheit, Wohlergehen und Grenzen gesellschaftlichen Zwangs."
+    ],
+    [
+      "Harriet Taylor Mill",
+      "1807–1858",
+      "19. Jahrhundert · Feministische Philosophie",
+      "Britische Autorin und intellektuelle Partnerin John Stuart Mills.",
+      "The Enfranchisement of Women",
+      "Gleichberechtigung und individuelle Unabhängigkeit."
+    ],
+    [
+      "William James",
+      "1842–1910",
+      "Pragmatismus · Psychologie",
+      "Amerikanischer Philosoph und Psychologe.",
+      "Pragmatism; The Principles of Psychology",
+      "Praktische Folgen von Überzeugungen und Erfahrung."
+    ],
+    [
+      "Edmund Husserl",
+      "1859–1938",
+      "20. Jahrhundert · Phänomenologie",
+      "Begründer der phänomenologischen Bewegung.",
+      "Logische Untersuchungen; Ideen I",
+      "Intentionalität und Beschreibung des Bewusstseins."
+    ],
+    [
+      "Bertrand Russell",
+      "1872–1970",
+      "20. Jahrhundert · Analytische Philosophie",
+      "Britischer Philosoph und Logiker.",
+      "The Problems of Philosophy; Principia Mathematica (mit Whitehead)",
+      "Logische Analyse und Erkenntniskritik."
+    ],
+    [
+      "Edith Stein",
+      "1891–1942",
+      "20. Jahrhundert · Phänomenologie",
+      "Philosophin und Schülerin Husserls; wurde in Auschwitz ermordet.",
+      "Zum Problem der Einfühlung; Endliches und ewiges Sein",
+      "Einfühlung, Person und Gemeinschaft."
+    ],
+    [
+      "Simone Weil",
+      "1909–1943",
+      "20. Jahrhundert · Sozialphilosophie",
+      "Französische Philosophin, die Arbeit, Unterdrückung und Aufmerksamkeit untersuchte.",
+      "Schwerkraft und Gnade; Die Verwurzelung",
+      "Aufmerksamkeit und Verantwortung gegenüber Leidenden."
+    ],
+    [
+      "Hannah Arendt",
+      "1906–1975",
+      "20. Jahrhundert · Politische Theorie",
+      "Politische Denkerin, die Herrschaft und gemeinsames Handeln analysierte.",
+      "Elemente und Ursprünge totaler Herrschaft; Vita activa",
+      "Pluralität, politische Freiheit und Verantwortung."
+    ],
+    [
+      "Simone de Beauvoir",
+      "1908–1986",
+      "20. Jahrhundert · Existenzphilosophie",
+      "Französische Philosophin und Schriftstellerin.",
+      "Das andere Geschlecht; Für eine Moral der Doppelsinnigkeit",
+      "Situierte Freiheit und gesellschaftliche Konstruktion von Geschlechterrollen."
+    ],
+    [
+      "Jean-Paul Sartre",
+      "1905–1980",
+      "20. Jahrhundert · Existenzialismus",
+      "Französischer Philosoph und Schriftsteller.",
+      "Das Sein und das Nichts; Der Existentialismus ist ein Humanismus",
+      "Freiheit, Verantwortung und Selbstentwurf."
+    ],
+    [
+      "Albert Camus",
+      "1913–1960",
+      "20. Jahrhundert · Philosophie des Absurden",
+      "Schriftsteller und Essayist, der das Absurde und die Revolte thematisierte.",
+      "Der Mythos des Sisyphos; Der Mensch in der Revolte",
+      "Leben angesichts fehlender letzter Gewissheit."
+    ],
+    [
+      "Frantz Fanon",
+      "1925–1961",
+      "20. Jahrhundert · Antikoloniales Denken",
+      "Psychiater und Autor aus Martinique.",
+      "Schwarze Haut, weiße Masken; Die Verdammten dieser Erde",
+      "Koloniale Herrschaft und Entfremdung."
+    ],
+    [
+      "Kwasi Wiredu",
+      "1931–2022",
+      "Afrikanische Philosophie · Gegenwart",
+      "Ghanaischer Philosoph, der begriffliche Entkolonialisierung untersuchte.",
+      "Philosophy and an African Culture",
+      "Kritische Prüfung philosophischer Begriffe und Konsens."
+    ],
+    [
+      "Martha Nussbaum",
+      "1947–",
+      "Gegenwart · Ethik",
+      "Amerikanische Philosophin mit Arbeiten zu Emotionen und Gerechtigkeit.",
+      "The Fragility of Goodness; Creating Capabilities",
+      "Menschliche Fähigkeiten und Bedingungen eines würdigen Lebens."
+    ],
+    [
+      "Judith Butler",
+      "1956–",
+      "Gegenwart · Sozialphilosophie",
+      "Philosophische Arbeiten zu Geschlecht, Normen und Verletzbarkeit.",
+      "Gender Trouble; Frames of War",
+      "Performativität und gesellschaftliche Anerkennung."
+    ]
+  ],
+  "quotes": [
+    [
+      "Habe Mut, dich deines eigenen Verstandes zu bedienen!",
+      "Immanuel Kant",
+      "Beantwortung der Frage: Was ist Aufklärung? (1784)",
+      "Vernunft"
+    ],
+    [
+      "Der Mensch kann zwar tun, was er will, aber er kann nicht wollen, was er will.",
+      "Arthur Schopenhauer",
+      "Über die Freiheit des menschlichen Willens (1839), sinngemäße Kurzfassung",
+      "Freiheit"
+    ],
+    [
+      "Was mich nicht umbringt, macht mich stärker.",
+      "Friedrich Nietzsche",
+      "Götzen-Dämmerung, Sprüche und Pfeile, 8 (1889)",
+      "Mut"
+    ],
+    [
+      "Man muss noch Chaos in sich haben, um einen tanzenden Stern gebären zu können.",
+      "Friedrich Nietzsche",
+      "Also sprach Zarathustra, Vorrede 5 (1883)",
+      "Leben"
+    ],
+    [
+      "Die Grenzen meiner Sprache bedeuten die Grenzen meiner Welt.",
+      "Ludwig Wittgenstein",
+      "Tractatus logico-philosophicus, 5.6 (1921)",
+      "Sprache"
+    ],
+    [
+      "Wovon man nicht sprechen kann, darüber muss man schweigen.",
+      "Ludwig Wittgenstein",
+      "Tractatus logico-philosophicus, 7 (1921)",
+      "Sprache"
+    ],
+    [
+      "Ich denke, also bin ich.",
+      "René Descartes",
+      "Discours de la méthode, Teil IV (1637), deutsche Wiedergabe",
+      "Erkenntnis"
+    ],
+    [
+      "Nicht die Dinge selbst beunruhigen die Menschen, sondern ihre Meinungen über die Dinge.",
+      "Epiktet",
+      "Handbüchlein, 5, deutsche Wiedergabe",
+      "Gelassenheit"
+    ],
+    [
+      "Ein ungeprüftes Leben ist für einen Menschen nicht lebenswert.",
+      "Sokrates",
+      "Platon, Apologie 38a, deutsche Wiedergabe",
+      "Selbsterkenntnis"
+    ],
+    [
+      "Alle Menschen streben von Natur aus nach Wissen.",
+      "Aristoteles",
+      "Metaphysik I, 1, 980a, deutsche Wiedergabe",
+      "Erkenntnis"
+    ],
+    [
+      "Nicht wenig Zeit haben wir, sondern viel verlieren wir.",
+      "Seneca",
+      "De brevitate vitae, 1, deutsche Wiedergabe",
+      "Zeit"
+    ],
+    [
+      "Das Glück deines Lebens hängt von der Beschaffenheit deiner Gedanken ab.",
+      "Mark Aurel",
+      "Selbstbetrachtungen III, 9, sinngemäße Wiedergabe",
+      "Gelassenheit"
+    ],
+    [
+      "Der Mensch ist frei geboren, und überall liegt er in Ketten.",
+      "Jean-Jacques Rousseau",
+      "Du contrat social I, 1 (1762), deutsche Wiedergabe",
+      "Freiheit"
+    ],
+    [
+      "Das Leben kann nur rückwärts verstanden, aber es muss vorwärts gelebt werden.",
+      "Søren Kierkegaard",
+      "Tagebücher, 1843, sinngemäße Wiedergabe",
+      "Leben"
+    ],
+    [
+      "Die Philosophen haben die Welt nur verschieden interpretiert; es kommt aber darauf an, sie zu verändern.",
+      "Karl Marx",
+      "Thesen über Feuerbach, 11 (1845)",
+      "Gesellschaft"
+    ],
+    [
+      "Gedanken ohne Inhalt sind leer, Anschauungen ohne Begriffe sind blind.",
+      "Immanuel Kant",
+      "Kritik der reinen Vernunft, A51/B75",
+      "Erkenntnis"
+    ],
+    [
+      "Der bestirnte Himmel über mir und das moralische Gesetz in mir.",
+      "Immanuel Kant",
+      "Kritik der praktischen Vernunft, Beschluss (1788), Auszug",
+      "Ethik"
+    ],
+    [
+      "Aufklärung ist der Ausgang des Menschen aus seiner selbst verschuldeten Unmündigkeit.",
+      "Immanuel Kant",
+      "Beantwortung der Frage: Was ist Aufklärung? (1784)",
+      "Freiheit"
+    ],
+    [
+      "Die Welt ist meine Vorstellung.",
+      "Arthur Schopenhauer",
+      "Die Welt als Wille und Vorstellung, § 1",
+      "Erkenntnis"
+    ],
+    [
+      "Die Welt ist alles, was der Fall ist.",
+      "Ludwig Wittgenstein",
+      "Tractatus logico-philosophicus, 1",
+      "Sprache"
+    ],
+    [
+      "Die Welt ist die Gesamtheit der Tatsachen, nicht der Dinge.",
+      "Ludwig Wittgenstein",
+      "Tractatus logico-philosophicus, 1.1",
+      "Erkenntnis"
+    ],
+    [
+      "Was sich überhaupt sagen lässt, lässt sich klar sagen.",
+      "Ludwig Wittgenstein",
+      "Tractatus logico-philosophicus, Vorwort, Auszug",
+      "Sprache"
+    ],
+    [
+      "Der Tod geht uns nichts an.",
+      "Epikur",
+      "Brief an Menoikeus, 124, eigene kurze Übersetzung",
+      "Leben"
+    ],
+    [
+      "Der Mensch ist von Natur aus ein politisches Lebewesen.",
+      "Aristoteles",
+      "Politik I, 2, 1253a, eigene Übersetzung",
+      "Gesellschaft"
+    ],
+    [
+      "Manches steht in unserer Macht, anderes nicht.",
+      "Epiktet",
+      "Handbüchlein, 1, eigene Übersetzung",
+      "Gelassenheit"
+    ],
+    [
+      "Die Sonne ist jeden Tag neu.",
+      "Heraklit",
+      "Fragment DK 22 B6, eigene Übersetzung",
+      "Zeit"
+    ],
+    [
+      "Alles Hervorragende ist ebenso schwierig wie selten.",
+      "Baruch de Spinoza",
+      "Ethik V, Lehrsatz 42, Scholium, eigene Übersetzung",
+      "Leben"
+    ],
+    [
+      "Die Vernunft ist und soll nur die Sklavin der Leidenschaften sein.",
+      "David Hume",
+      "A Treatise of Human Nature II, 3, 3, eigene Übersetzung",
+      "Vernunft"
+    ],
+    [
+      "Der Anfang ist der wichtigste Teil jeder Arbeit.",
+      "Platon",
+      "Politeia II, 377a, eigene Übersetzung",
+      "Bildung"
+    ],
+    [
+      "Ist es nicht eine Freude, zu lernen und das Gelernte zur rechten Zeit zu üben?",
+      "Konfuzius",
+      "Lunyu 1.1 · eigene deutsche Wiedergabe, Quellenprüfung ausstehend",
+      "Bildung"
+    ],
+    [
+      "Was du selbst nicht wünschst, füge anderen nicht zu.",
+      "Konfuzius",
+      "Lunyu 15.24 · eigene deutsche Wiedergabe, Quellenprüfung ausstehend",
+      "Ethik"
+    ],
+    [
+      "Eine Reise von tausend Meilen beginnt unter den Füßen.",
+      "Laozi",
+      "Daodejing 64 · eigene deutsche Wiedergabe, Quellenprüfung ausstehend",
+      "Leben"
+    ],
+    [
+      "Wer andere kennt, ist klug; wer sich selbst kennt, ist weise.",
+      "Laozi",
+      "Daodejing 33 · eigene deutsche Wiedergabe, Quellenprüfung ausstehend",
+      "Selbsterkenntnis"
+    ],
+    [
+      "Was also ist die Zeit?",
+      "Augustinus",
+      "Confessiones XI, 14, 17 · eigene deutsche Wiedergabe, Quellenprüfung ausstehend",
+      "Zeit"
+    ],
+    [
+      "Unruhig ist unser Herz, bis es ruht in dir.",
+      "Augustinus",
+      "Confessiones I, 1, 1 · eigene deutsche Wiedergabe, Quellenprüfung ausstehend",
+      "Leben"
+    ],
+    [
+      "Was weiß ich?",
+      "Michel de Montaigne",
+      "Essais II, 12 · eigene deutsche Wiedergabe, Quellenprüfung ausstehend",
+      "Erkenntnis"
+    ],
+    [
+      "Wissen ist Macht.",
+      "Thomas Hobbes",
+      "Leviathan I, 10 (scientia potentia est in der lateinischen Fassung) · eigene deutsche Wiedergabe, Quellenprüfung ausstehend",
+      "Erkenntnis"
+    ],
+    [
+      "Das Herz hat seine Gründe, die die Vernunft nicht kennt.",
+      "Blaise Pascal",
+      "Pensées, Lafuma 423 · eigene deutsche Wiedergabe, Quellenprüfung ausstehend",
+      "Vernunft"
+    ],
+    [
+      "Ich wünsche nicht, dass Frauen Macht über Männer haben, sondern über sich selbst.",
+      "Mary Wollstonecraft",
+      "A Vindication of the Rights of Woman, Kapitel 4 · eigene deutsche Wiedergabe, Quellenprüfung ausstehend",
+      "Freiheit"
+    ],
+    [
+      "Über sich selbst, über seinen eigenen Körper und Geist, ist das Individuum souverän.",
+      "John Stuart Mill",
+      "On Liberty, Kapitel 1 · eigene deutsche Wiedergabe, Quellenprüfung ausstehend",
+      "Freiheit"
+    ],
+    [
+      "Wo kein Gesetz ist, gibt es keine Freiheit.",
+      "John Locke",
+      "Second Treatise of Government, §57 · eigene deutsche Wiedergabe, Quellenprüfung ausstehend",
+      "Freiheit"
+    ],
+    [
+      "Menschliches Wissen und menschliche Macht fallen zusammen.",
+      "Francis Bacon",
+      "Novum Organum I, 3 · eigene deutsche Wiedergabe, Quellenprüfung ausstehend",
+      "Erkenntnis"
+    ],
+    [
+      "Die Monaden haben keine Fenster.",
+      "Gottfried Wilhelm Leibniz",
+      "Monadologie, §7 · eigene deutsche Wiedergabe, Quellenprüfung ausstehend",
+      "Erkenntnis"
+    ],
+    [
+      "Das Gute ist zu tun und anzustreben, das Böse zu meiden.",
+      "Thomas von Aquin",
+      "Summa theologiae I–II, q. 94, a. 2 · eigene deutsche Wiedergabe, Quellenprüfung ausstehend",
+      "Ethik"
+    ],
+    [
+      "Eine Schwalbe macht noch keinen Frühling.",
+      "Aristoteles",
+      "Nikomachische Ethik I, 7, 1098a · eigene deutsche Wiedergabe, Quellenprüfung ausstehend",
+      "Leben"
+    ],
+    [
+      "Während wir aufschieben, eilt das Leben vorbei.",
+      "Seneca",
+      "Epistulae morales 1, 2 · eigene deutsche Wiedergabe, Quellenprüfung ausstehend",
+      "Zeit"
+    ],
+    [
+      "Das Hindernis auf dem Weg wird zum Weg.",
+      "Mark Aurel",
+      "Selbstbetrachtungen V, 20 (sinngemäß) · eigene deutsche Wiedergabe, Quellenprüfung ausstehend",
+      "Mut"
+    ],
+    [
+      "Das Staunen ist der Anfang der Philosophie.",
+      "Platon",
+      "Theaitetos 155d (sinngemäß) · eigene deutsche Wiedergabe, Quellenprüfung ausstehend",
+      "Erkenntnis"
+    ],
+    [
+      "Von allem, was die Weisheit für das Glück des ganzen Lebens bereitstellt, ist der Erwerb der Freundschaft das Größte.",
+      "Epikur",
+      "Hauptlehrsätze 27 · eigene deutsche Wiedergabe, Quellenprüfung ausstehend",
+      "Freundschaft"
+    ],
+    [
+      "Jedes Ding strebt, soweit es an ihm liegt, in seinem Sein zu verharren.",
+      "Baruch de Spinoza",
+      "Ethik III, Lehrsatz 6 · eigene deutsche Wiedergabe, Quellenprüfung ausstehend",
+      "Leben"
+    ],
+    [
+      "Was der Fall ist, die Tatsache, ist das Bestehen von Sachverhalten.",
+      "Ludwig Wittgenstein",
+      "Tractatus logico-philosophicus, 2",
+      "Sprache"
+    ],
+    [
+      "Das logische Bild der Tatsachen ist der Gedanke.",
+      "Ludwig Wittgenstein",
+      "Tractatus logico-philosophicus, 3",
+      "Sprache"
+    ],
+    [
+      "Der Gedanke ist der sinnvolle Satz.",
+      "Ludwig Wittgenstein",
+      "Tractatus logico-philosophicus, 4",
+      "Sprache"
+    ],
+    [
+      "Der Satz ist ein Bild der Wirklichkeit.",
+      "Ludwig Wittgenstein",
+      "Tractatus logico-philosophicus, 4.01",
+      "Sprache"
+    ],
+    [
+      "Alles ist uns fremd, nur die Zeit gehört uns.",
+      "Seneca",
+      "Epistulae morales, 1, 3 · eigene deutsche Wiedergabe",
+      "Zeit"
+    ],
+    [
+      "Menschen lernen, indem sie lehren.",
+      "Seneca",
+      "Epistulae morales, 7, 8 · eigene deutsche Wiedergabe",
+      "Erkenntnis"
+    ],
+    [
+      "Der freie Mensch denkt an nichts weniger als an den Tod.",
+      "Baruch de Spinoza",
+      "Ethica IV, Lehrsatz 67 · eigene deutsche Wiedergabe",
+      "Freiheit"
+    ],
+    [
+      "Das Herz hat seine Gründe, die der Verstand nicht kennt.",
+      "Blaise Pascal",
+      "Pensées, Fragment Lafuma 423 · eigene deutsche Wiedergabe",
+      "Erkenntnis"
+    ],
+    [
+      "Ich bin, ich existiere.",
+      "René Descartes",
+      "Meditationes II · eigene deutsche Wiedergabe",
+      "Erkenntnis"
+    ],
+    [
+      "Es ist überall nichts in der Welt, ja überhaupt auch außer derselben zu denken möglich, was ohne Einschränkung für gut könnte gehalten werden, als allein ein guter Wille.",
+      "Immanuel Kant",
+      "Grundlegung zur Metaphysik der Sitten, AA IV 393",
+      "Ethik"
+    ],
+    [
+      "Der Mensch ist das einzige Geschöpf, das erzogen werden muss.",
+      "Immanuel Kant",
+      "Über Pädagogik, Einleitung, modernisierte Schreibung · redaktioneller Quellenhinweis",
+      "Bildung"
+    ],
+    [
+      "Ohne Musik wäre das Leben ein Irrtum.",
+      "Friedrich Nietzsche",
+      "Götzen-Dämmerung, Sprüche und Pfeile 33, modernisierte Schreibung · redaktioneller Quellenhinweis",
+      "Kunst"
+    ],
+    [
+      "Wer ein Warum zum Leben hat, erträgt fast jedes Wie.",
+      "Friedrich Nietzsche",
+      "Götzen-Dämmerung, Sprüche und Pfeile 12, sinngemäße Wiedergabe · redaktioneller Quellenhinweis",
+      "Leben"
+    ],
+    [
+      "Man vergilt einem Lehrer schlecht, wenn man immer nur der Schüler bleibt.",
+      "Friedrich Nietzsche",
+      "Also sprach Zarathustra I, Von der schenkenden Tugend 3 · redaktioneller Quellenhinweis",
+      "Bildung"
+    ],
+    [
+      "Gott ist tot.",
+      "Friedrich Nietzsche",
+      "Die fröhliche Wissenschaft §125, modernisierte Schreibung · redaktioneller Quellenhinweis",
+      "Religion"
+    ],
+    [
+      "Das Bild ist ein Modell der Wirklichkeit.",
+      "Ludwig Wittgenstein",
+      "Tractatus 2.12 · redaktioneller Quellenhinweis",
+      "Sprache"
+    ],
+    [
+      "Die Logik ist keine Lehre, sondern ein Spiegelbild der Welt.",
+      "Ludwig Wittgenstein",
+      "Tractatus 6.13 · redaktioneller Quellenhinweis",
+      "Sprache"
+    ],
+    [
+      "Der Mensch ist ein metaphysisches Tier.",
+      "Arthur Schopenhauer",
+      "Die Welt als Wille und Vorstellung II, Kap. 17, Kurzfassung · redaktioneller Quellenhinweis",
+      "Erkenntnis"
+    ],
+    [
+      "Das Wahre ist das Ganze.",
+      "Georg Wilhelm Friedrich Hegel",
+      "Phänomenologie des Geistes, Vorrede · redaktioneller Quellenhinweis",
+      "Erkenntnis"
+    ],
+    [
+      "Die Eule der Minerva beginnt erst mit der einbrechenden Dämmerung ihren Flug.",
+      "Georg Wilhelm Friedrich Hegel",
+      "Grundlinien der Philosophie des Rechts, Vorrede · redaktioneller Quellenhinweis",
+      "Erkenntnis"
+    ],
+    [
+      "Nicht wer wenig hat, sondern wer mehr begehrt, ist arm.",
+      "Seneca",
+      "Epistulae morales 2, 6, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Genügsamkeit"
+    ],
+    [
+      "Solange du lebst, lerne zu leben.",
+      "Seneca",
+      "Epistulae morales 76, 3, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Bildung"
+    ],
+    [
+      "Wer überall ist, ist nirgends.",
+      "Seneca",
+      "Epistulae morales 2, 2, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Aufmerksamkeit"
+    ],
+    [
+      "Verlange nicht, dass die Dinge geschehen, wie du willst; wolle, dass sie geschehen, wie sie geschehen.",
+      "Epiktet",
+      "Handbüchlein 8, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Gelassenheit"
+    ],
+    [
+      "Wenn du Fortschritte machen willst, ertrage es, in äußeren Dingen für töricht gehalten zu werden.",
+      "Epiktet",
+      "Handbüchlein 13, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Mut"
+    ],
+    [
+      "Was dem Schwarm nicht nützt, nützt auch der Biene nicht.",
+      "Mark Aurel",
+      "Selbstbetrachtungen VI, 54, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Gesellschaft"
+    ],
+    [
+      "Die beste Vergeltung ist, nicht so zu werden wie derjenige, der Unrecht tut.",
+      "Mark Aurel",
+      "Selbstbetrachtungen VI, 6, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Ethik"
+    ],
+    [
+      "Verschwende keine Zeit mehr damit, darüber zu reden, wie ein guter Mensch sein soll. Sei einer.",
+      "Mark Aurel",
+      "Selbstbetrachtungen X, 16, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Ethik"
+    ],
+    [
+      "Wer das Genug nicht für genug hält, dem ist nichts genug.",
+      "Epikur",
+      "Vatikanische Spruchsammlung 68, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Genügsamkeit"
+    ],
+    [
+      "Der Freund ist ein anderes Selbst.",
+      "Aristoteles",
+      "Nikomachische Ethik IX, 4, 1166a, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Freundschaft"
+    ],
+    [
+      "Die Tugend ist eine Haltung, die sich in Entscheidungen zeigt.",
+      "Aristoteles",
+      "Nikomachische Ethik II, 6, 1106b, sinngemäße Kurzfassung · redaktioneller Quellenhinweis",
+      "Ethik"
+    ],
+    [
+      "Das Unrecht tun ist schlimmer als Unrecht leiden.",
+      "Platon",
+      "Gorgias 474b–475e, sinngemäße Wiedergabe · redaktioneller Quellenhinweis",
+      "Ethik"
+    ],
+    [
+      "Der Charakter des Menschen ist sein Schicksal.",
+      "Heraklit",
+      "Fragment DK 22 B119, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Leben"
+    ],
+    [
+      "Die Freude ist der Übergang des Menschen von geringerer zu größerer Vollkommenheit.",
+      "Baruch de Spinoza",
+      "Ethik III, Definitionen der Affekte 2, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Gefühle"
+    ],
+    [
+      "Die Gewohnheit ist die große Führerin des menschlichen Lebens.",
+      "David Hume",
+      "Enquiry concerning Human Understanding V, 1, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Erkenntnis"
+    ],
+    [
+      "Der Stärkste ist nie stark genug, um immer Herr zu sein.",
+      "Jean-Jacques Rousseau",
+      "Du contrat social I, 3, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Gesellschaft"
+    ],
+    [
+      "Der gesunde Verstand ist die am besten verteilte Sache der Welt.",
+      "René Descartes",
+      "Discours de la méthode I, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Vernunft"
+    ],
+    [
+      "Die einzige Freiheit, die diesen Namen verdient, ist die, unser eigenes Wohl auf unsere eigene Weise zu verfolgen.",
+      "John Stuart Mill",
+      "On Liberty I, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Freiheit"
+    ],
+    [
+      "Die Arbeit seines Körpers und das Werk seiner Hände gehören ihm eigentlich selbst.",
+      "John Locke",
+      "Second Treatise §27, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Gesellschaft"
+    ],
+    [
+      "Stärke den weiblichen Geist, indem du ihn erweiterst, und dem blinden Gehorsam wird ein Ende gesetzt.",
+      "Mary Wollstonecraft",
+      "A Vindication of the Rights of Woman, Kap. 2, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Bildung"
+    ],
+    [
+      "Die Natur wird nur besiegt, indem man ihr gehorcht.",
+      "Francis Bacon",
+      "Novum Organum I, 3, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Natur"
+    ],
+    [
+      "Wo keine gemeinsame Macht besteht, gibt es kein Gesetz; wo kein Gesetz besteht, kein Unrecht.",
+      "Thomas Hobbes",
+      "Leviathan I, 13, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Gesellschaft"
+    ],
+    [
+      "Wer genug kennt, ist reich.",
+      "Laozi",
+      "Daodejing 33, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Genügsamkeit"
+    ],
+    [
+      "Das Weiche und Schwache überwindet das Harte und Starke.",
+      "Laozi",
+      "Daodejing 78, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Gelassenheit"
+    ],
+    [
+      "Lernen ohne Denken ist vergeblich; Denken ohne Lernen ist gefährlich.",
+      "Konfuzius",
+      "Lunyu 2.15, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Bildung"
+    ],
+    [
+      "Der Edle ist harmonisch, ohne sich anzupassen.",
+      "Konfuzius",
+      "Lunyu 13.23, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Gesellschaft"
+    ],
+    [
+      "Der Mensch besitzt ein Herz, das das Leiden anderer nicht erträgt.",
+      "Mengzi",
+      "Mengzi 2A.6, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Ethik"
+    ],
+    [
+      "Mein Leben ist begrenzt, das Wissen aber ist unbegrenzt.",
+      "Zhuangzi",
+      "Zhuangzi 3, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Erkenntnis"
+    ],
+    [
+      "Liebe, und tu, was du willst.",
+      "Augustinus",
+      "In epistulam Ioannis ad Parthos, Traktat VII, 8, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Liebe"
+    ],
+    [
+      "Die Gnade hebt die Natur nicht auf, sondern vollendet sie.",
+      "Thomas von Aquin",
+      "Summa theologiae I, q.1, a.8, ad 2, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Religion"
+    ],
+    [
+      "Der Mensch ist nur ein Schilfrohr, das schwächste der Natur; aber ein denkendes Schilfrohr.",
+      "Blaise Pascal",
+      "Pensées, Lafuma 200, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Leben"
+    ],
+    [
+      "Jeder Mensch trägt die ganze Gestalt des Menschseins in sich.",
+      "Michel de Montaigne",
+      "Essais III, 2, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Selbsterkenntnis"
+    ],
+    [
+      "Das gesellschaftliche Sein bestimmt das Bewusstsein.",
+      "Karl Marx",
+      "Zur Kritik der politischen Ökonomie, Vorwort 1859, Kurzfassung · redaktioneller Quellenhinweis",
+      "Gesellschaft"
+    ],
+    [
+      "Die Angst ist der Schwindel der Freiheit.",
+      "Søren Kierkegaard",
+      "Der Begriff Angst, Kap. II, eigene Wiedergabe · redaktioneller Quellenhinweis",
+      "Gefühle"
+    ]
+  ],
+  "explanations": {
+    "Je pense, donc je suis.": [
+      "Je pense, donc je suis.",
+      "Discours de la méthode IV",
+      "Das Denken erweist für Descartes die Existenz des denkenden Subjekts, selbst unter radikalem Zweifel."
+    ],
+    "Die Grenzen meiner Sprache bedeuten die Grenzen meiner Welt.": [
+      "Die Grenzen meiner Sprache bedeuten die Grenzen meiner Welt.",
+      "Tractatus 5.6",
+      "Die Aussage verbindet die Grenzen sinnvoller sprachlicher Darstellung mit denen der beschreibbaren Welt."
+    ],
+    "Wovon man nicht sprechen kann, darüber muss man schweigen.": [
+      "Wovon man nicht sprechen kann, darüber muss man schweigen.",
+      "Tractatus 7",
+      "Der Schluss des Tractatus markiert die Grenze dessen, was sich in sinnvollen Sätzen ausdrücken lässt."
+    ],
+    "Habe Mut, dich deines eigenen Verstandes zu bedienen!": [
+      "Habe Mut, dich deines eigenen Verstandes zu bedienen!",
+      "Was ist Aufklärung? (1784)",
+      "Aufklärung verlangt eigenständiges Urteilen statt unkritischer Abhängigkeit von Autoritäten."
+    ],
+    "Was mich nicht umbringt, macht mich stärker.": [
+      "Was mich nicht umbringt, macht mich stärker.",
+      "Götzen-Dämmerung, Sprüche und Pfeile 8",
+      "Nietzsche formuliert eine zugespitzte Perspektive auf Selbstüberwindung; sie ist keine allgemeine Garantie, dass Leiden stärkt."
+    ],
+    "Gedanken ohne Inhalt sind leer, Anschauungen ohne Begriffe sind blind.": [
+      "Gedanken ohne Inhalt sind leer, Anschauungen ohne Begriffe sind blind.",
+      "Kritik der reinen Vernunft A51/B75",
+      "Erkenntnis entsteht nach Kant durch das Zusammenwirken von sinnlicher Anschauung und begrifflichem Denken."
+    ],
+    "Die Welt ist meine Vorstellung.": [
+      "Die Welt ist meine Vorstellung.",
+      "Die Welt als Wille und Vorstellung § 1",
+      "Die erfahrbare Welt ist immer Gegenstand für ein erkennendes Subjekt; damit ist nicht gemeint, dass sie beliebig erfunden wird."
+    ],
+    "Die Welt ist alles, was der Fall ist.": [
+      "Die Welt ist alles, was der Fall ist.",
+      "Tractatus 1",
+      "Wittgenstein beginnt mit einer Auffassung der Welt als Gesamtheit bestehender Sachverhalte."
+    ],
+    "Die Welt ist die Gesamtheit der Tatsachen, nicht der Dinge.": [
+      "Die Welt ist die Gesamtheit der Tatsachen, nicht der Dinge.",
+      "Tractatus 1.1",
+      "Nicht bloß Gegenstände, sondern ihr tatsächliches Zusammenbestehen bestimmt die Welt."
+    ],
+    "L’homme est né libre, et partout il est dans les fers.": [
+      "L’homme est né libre, et partout il est dans les fers.",
+      "Du contrat social I, 1",
+      "Rousseau untersucht, unter welchen Bedingungen politische Herrschaft mit menschlicher Freiheit vereinbar sein kann."
+    ],
+    "Ich denke, also bin ich.": [
+      "Je pense, donc je suis.",
+      "Discours de la méthode IV",
+      "Das Denken erweist für Descartes die Existenz des denkenden Subjekts, selbst unter radikalem Zweifel."
+    ],
+    "Der Mensch ist frei geboren, und überall liegt er in Ketten.": [
+      "L’homme est né libre, et partout il est dans les fers.",
+      "Du contrat social I, 1",
+      "Rousseau untersucht, unter welchen Bedingungen politische Herrschaft mit menschlicher Freiheit vereinbar sein kann."
+    ],
+    "Was der Fall ist, die Tatsache, ist das Bestehen von Sachverhalten.": [
+      "Was der Fall ist, die Tatsache, ist das Bestehen von Sachverhalten.",
+      "Tractatus logico-philosophicus, 2",
+      "Tatsachen werden durch bestehende Konfigurationen von Gegenständen bestimmt."
+    ],
+    "Das logische Bild der Tatsachen ist der Gedanke.": [
+      "Das logische Bild der Tatsachen ist der Gedanke.",
+      "Tractatus logico-philosophicus, 3",
+      "Gedanken können Tatsachen aufgrund einer gemeinsamen logischen Struktur darstellen."
+    ],
+    "Der Gedanke ist der sinnvolle Satz.": [
+      "Der Gedanke ist der sinnvolle Satz.",
+      "Tractatus logico-philosophicus, 4",
+      "Der frühe Wittgenstein verbindet Gedanken mit sprachlich ausdrückbarem Sinn."
+    ],
+    "Der Satz ist ein Bild der Wirklichkeit.": [
+      "Der Satz ist ein Bild der Wirklichkeit.",
+      "Tractatus logico-philosophicus, 4.01",
+      "Ein Satz stellt eine mögliche Sachlage dar und kann deshalb wahr oder falsch sein."
+    ],
+    "Alles ist uns fremd, nur die Zeit gehört uns.": [
+      "Omnia, Lucili, aliena sunt, tempus tantum nostrum est.",
+      "Epistulae morales, 1, 3",
+      "Seneca fordert einen bewussten Umgang mit der begrenzten Lebenszeit."
+    ],
+    "Menschen lernen, indem sie lehren.": [
+      "Homines dum docent discunt.",
+      "Epistulae morales, 7, 8",
+      "Das Vermitteln von Wissen vertieft auch das eigene Verständnis."
+    ],
+    "Der freie Mensch denkt an nichts weniger als an den Tod.": [
+      "Homo liber de nulla re minus quam de morte cogitat.",
+      "Ethica IV, Lehrsatz 67",
+      "Spinoza versteht vernünftige Freiheit als Hinwendung zum Leben statt zur Todesfurcht."
+    ],
+    "Das Herz hat seine Gründe, die der Verstand nicht kennt.": [
+      "Le cœur a ses raisons que la raison ne connaît point.",
+      "Pensées, Fragment Lafuma 423",
+      "Pascal unterscheidet diskursives Denken von anderen Formen unmittelbarer Einsicht."
+    ],
+    "Ich bin, ich existiere.": [
+      "Ego sum, ego existo.",
+      "Meditationes II",
+      "Im Vollzug des Denkens ist die eigene Existenz für Descartes gewiss."
+    ],
+    "Es ist überall nichts in der Welt, ja überhaupt auch außer derselben zu denken möglich, was ohne Einschränkung für gut könnte gehalten werden, als allein ein guter Wille.": [
+      "Es ist überall nichts in der Welt, ja überhaupt auch außer derselben zu denken möglich, was ohne Einschränkung für gut könnte gehalten werden, als allein ein guter Wille.",
+      "Grundlegung zur Metaphysik der Sitten, AA IV 393",
+      "Für Kant hängt der unbedingte moralische Wert nicht von Talent, Erfolg oder Glück ab, sondern vom guten Willen."
+    ]
+  },
+  "categories": {
+    "regions": {
+      "Griechische Philosophie": [
+        "Sokrates",
+        "Platon",
+        "Aristoteles",
+        "Epiktet",
+        "Epikur",
+        "Heraklit",
+        "Hypatia",
+        "Plotin"
+      ],
+      "Römische Philosophie": [
+        "Seneca",
+        "Mark Aurel"
+      ],
+      "Deutsche Philosophie": [
+        "Immanuel Kant",
+        "Arthur Schopenhauer",
+        "Karl Marx",
+        "Friedrich Nietzsche",
+        "Georg Wilhelm Friedrich Hegel",
+        "Gottfried Wilhelm Leibniz",
+        "Edmund Husserl",
+        "Edith Stein",
+        "Hannah Arendt"
+      ],
+      "Französische Philosophie": [
+        "René Descartes",
+        "Jean-Jacques Rousseau",
+        "Christine de Pizan",
+        "Michel de Montaigne",
+        "Blaise Pascal",
+        "Émilie du Châtelet",
+        "Simone Weil",
+        "Simone de Beauvoir",
+        "Jean-Paul Sartre",
+        "Albert Camus"
+      ],
+      "Britische Philosophie": [
+        "David Hume",
+        "Francis Bacon",
+        "Thomas Hobbes",
+        "John Locke",
+        "Mary Wollstonecraft",
+        "John Stuart Mill",
+        "Harriet Taylor Mill",
+        "Bertrand Russell"
+      ],
+      "Spanische Philosophie": [
+        "Averroes",
+        "Maimonides"
+      ],
+      "Italienische Philosophie": [
+        "Niccolò Machiavelli",
+        "Thomas von Aquin"
+      ],
+      "Chinesische Philosophie": [
+        "Konfuzius",
+        "Mengzi",
+        "Laozi",
+        "Zhuangzi"
+      ],
+      "Indische Philosophie": [
+        "Nāgārjuna"
+      ],
+      "Afrikanische Philosophie": [
+        "Kwasi Wiredu"
+      ],
+      "Islamische Philosophie": [
+        "Avicenna",
+        "Al-Ghazālī",
+        "Averroes"
+      ],
+      "Nordamerikanische Philosophie": [
+        "William James",
+        "Martha Nussbaum",
+        "Judith Butler"
+      ],
+      "Österreichische Philosophie": [
+        "Ludwig Wittgenstein"
+      ],
+      "Dänische Philosophie": [
+        "Søren Kierkegaard"
+      ],
+      "Niederländische Philosophie": [
+        "Baruch de Spinoza"
+      ],
+      "Karibische Philosophie": [
+        "Frantz Fanon"
+      ],
+      "Nordafrikanische Philosophie": [
+        "Augustinus"
+      ]
+    },
+    "women": [
+      "Hypatia",
+      "Christine de Pizan",
+      "Émilie du Châtelet",
+      "Mary Wollstonecraft",
+      "Harriet Taylor Mill",
+      "Edith Stein",
+      "Simone Weil",
+      "Hannah Arendt",
+      "Simone de Beauvoir",
+      "Martha Nussbaum",
+      "Judith Butler"
+    ],
+    "literature": [
+      "Christine de Pizan",
+      "Niccolò Machiavelli",
+      "Michel de Montaigne",
+      "Blaise Pascal",
+      "Mary Wollstonecraft",
+      "Simone de Beauvoir",
+      "Jean-Paul Sartre",
+      "Albert Camus",
+      "Frantz Fanon"
+    ],
+    "epochs": {
+      "Antike": [
+        "Sokrates",
+        "Platon",
+        "Aristoteles",
+        "Epiktet",
+        "Seneca",
+        "Mark Aurel",
+        "Epikur",
+        "Heraklit"
+      ],
+      "Neuzeit": [
+        "René Descartes",
+        "Baruch de Spinoza",
+        "Francis Bacon",
+        "Thomas Hobbes",
+        "Blaise Pascal",
+        "John Locke",
+        "Gottfried Wilhelm Leibniz"
+      ],
+      "Aufklärung": [
+        "Jean-Jacques Rousseau",
+        "Immanuel Kant",
+        "David Hume",
+        "Émilie du Châtelet",
+        "Mary Wollstonecraft"
+      ],
+      "19. Jahrhundert": [
+        "Arthur Schopenhauer",
+        "Søren Kierkegaard",
+        "Karl Marx",
+        "Friedrich Nietzsche",
+        "Georg Wilhelm Friedrich Hegel",
+        "John Stuart Mill",
+        "Harriet Taylor Mill",
+        "William James"
+      ],
+      "20. Jahrhundert": [
+        "Ludwig Wittgenstein",
+        "Edmund Husserl",
+        "Bertrand Russell",
+        "Edith Stein",
+        "Simone Weil",
+        "Hannah Arendt",
+        "Simone de Beauvoir",
+        "Jean-Paul Sartre",
+        "Albert Camus",
+        "Frantz Fanon"
+      ],
+      "Außereuropäische Traditionen": [
+        "Konfuzius",
+        "Mengzi",
+        "Laozi",
+        "Zhuangzi",
+        "Nāgārjuna",
+        "Kwasi Wiredu"
+      ],
+      "Spätantike": [
+        "Hypatia",
+        "Plotin",
+        "Augustinus"
+      ],
+      "Mittelalter": [
+        "Avicenna",
+        "Al-Ghazālī",
+        "Averroes",
+        "Maimonides",
+        "Thomas von Aquin",
+        "Christine de Pizan"
+      ],
+      "Renaissance": [
+        "Niccolò Machiavelli",
+        "Michel de Montaigne"
+      ],
+      "Gegenwart": [
+        "Martha Nussbaum",
+        "Judith Butler"
+      ]
+    },
+    "schools": {
+      "Ethik": [
+        "Sokrates",
+        "Martha Nussbaum"
+      ],
+      "Ideenlehre": [
+        "Platon"
+      ],
+      "Tugendethik": [
+        "Aristoteles"
+      ],
+      "Stoizismus": [
+        "Epiktet",
+        "Seneca",
+        "Mark Aurel"
+      ],
+      "Rationalismus": [
+        "René Descartes",
+        "Baruch de Spinoza",
+        "Gottfried Wilhelm Leibniz"
+      ],
+      "Politische Philosophie": [
+        "Jean-Jacques Rousseau",
+        "Niccolò Machiavelli",
+        "Thomas Hobbes"
+      ],
+      "Kritische Philosophie": [
+        "Immanuel Kant"
+      ],
+      "Willensmetaphysik": [
+        "Arthur Schopenhauer"
+      ],
+      "Existenzphilosophie": [
+        "Søren Kierkegaard",
+        "Simone de Beauvoir"
+      ],
+      "Gesellschaftskritik": [
+        "Karl Marx"
+      ],
+      "Moralkritik": [
+        "Friedrich Nietzsche"
+      ],
+      "Sprachphilosophie": [
+        "Ludwig Wittgenstein"
+      ],
+      "Empirismus": [
+        "David Hume",
+        "John Locke"
+      ],
+      "Epikureismus": [
+        "Epikur"
+      ],
+      "Naturphilosophie": [
+        "Heraklit",
+        "Émilie du Châtelet"
+      ],
+      "Deutscher Idealismus": [
+        "Georg Wilhelm Friedrich Hegel"
+      ],
+      "Konfuzianismus": [
+        "Konfuzius",
+        "Mengzi"
+      ],
+      "Daoismus": [
+        "Laozi",
+        "Zhuangzi"
+      ],
+      "Madhyamaka": [
+        "Nāgārjuna"
+      ],
+      "Neuplatonismus": [
+        "Hypatia",
+        "Plotin"
+      ],
+      "Christliche Philosophie": [
+        "Augustinus"
+      ],
+      "Islamische Philosophie": [
+        "Avicenna",
+        "Al-Ghazālī",
+        "Averroes"
+      ],
+      "Jüdische Philosophie": [
+        "Maimonides"
+      ],
+      "Scholastik": [
+        "Thomas von Aquin"
+      ],
+      "Politisches Denken": [
+        "Christine de Pizan"
+      ],
+      "Skeptizismus": [
+        "Michel de Montaigne"
+      ],
+      "Wissenschaftsphilosophie": [
+        "Francis Bacon"
+      ],
+      "Religionsphilosophie": [
+        "Blaise Pascal"
+      ],
+      "Feministische Philosophie": [
+        "Mary Wollstonecraft",
+        "Harriet Taylor Mill"
+      ],
+      "Utilitarismus": [
+        "John Stuart Mill"
+      ],
+      "Pragmatismus": [
+        "William James"
+      ],
+      "Phänomenologie": [
+        "Edmund Husserl",
+        "Edith Stein"
+      ],
+      "Analytische Philosophie": [
+        "Bertrand Russell"
+      ],
+      "Sozialphilosophie": [
+        "Simone Weil",
+        "Judith Butler"
+      ],
+      "Politische Theorie": [
+        "Hannah Arendt"
+      ],
+      "Existenzialismus": [
+        "Jean-Paul Sartre"
+      ],
+      "Philosophie des Absurden": [
+        "Albert Camus"
+      ],
+      "Antikoloniales Denken": [
+        "Frantz Fanon"
+      ],
+      "Gegenwart": [
+        "Kwasi Wiredu"
+      ]
+    }
+  }
+}

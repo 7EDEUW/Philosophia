@@ -1,0 +1,14 @@
+PHILOSOPHIA 1.3 – Geschenk für Jasmin
+
+LOKAL AUSPROBIEREN: ZIP entpacken und index.html öffnen. Keine Installation nötig. Für Offline-PWA-Test: im Ordner python -m http.server 8000 ausführen, http://localhost:8000 öffnen.
+VERÖFFENTLICHEN: Alle Dateien dieses Ordners gemeinsam auf einem statischen HTTPS-Webhost veröffentlichen (z.B. GitHub Pages). Die endgültige Adresse aufrufen und testen. Keine privaten Daten oder Zugangsdaten in die Dateien schreiben. Die Widmung ist im öffentlich erreichbaren Quellcode sichtbar.
+NFC: Auf alle drei NTAG213 mit einer NFC-Schreib-App denselben HTTPS-Link als URL/NDEF schreiben. Erst nach erfolgreichem Test optional dauerhaft schreibschützen. iPhone und Android auf dem Zielgerät testen.
+OFFLINE: App zunächst online öffnen, Cache aktiv werden lassen. Auf iPhone in Safari über Teilen zum Home-Bildschirm hinzufügen; Android über Browser-Menü installieren. Flugmodus aktivieren und aus dem Home-Bildschirm starten. NFC kann einen anderen Browser-Kontext öffnen; Offline-Aufruf direkt vom Tag ist nicht garantiert. Browser kann lokale Daten löschen. Favoriten und Statistik sind lokal.
+INHALT: 57 Profile, 104 Zitate bzw. Wiedergaben, 20 Kontext-Erklärungen. Quellen sind redaktionelle Hinweise, keine vollständig geprüfte Edition. Keine Porträts (Initialen als Ersatz), keine Anmeldung oder externen Dienste für die Kern-App. Ziel 200 Profile / 5000 Zitate nicht erreicht. Für Ausbau quotes.js, profiles.js, explanations.js ergänzen; bestehende Reihenfolge wegen lokal gespeicherter Favoriten beibehalten. Cache-Version in sw.js bei Updates ändern.
+DESIGN: Automatische meteorologische Jahreszeiten, Weihnachten 24–26.12., Neujahr 31.12.–1.1., Geburtstag jährlich 19.04. (hat Vorrang), Hell/Dunkel/System und klassisch. Geburtstagsvorschau unter Einstellungen.
+
+VERSION 1.1: Nur ein Tagesgedanke auf Heute, kein Zufallsgenerator. Die Bibliothek bleibt frei zugänglich: Autorenordner A–Z, sämtliche Zitate je Autor, alternativ Alle Zitate oder Zeitstrahl. Tagesauswahl wird lokal für das Datum gespeichert.
+
+VERSION 1.2: Favoriten aus allen Zitatansichten, sofortige Aktualisierung ohne erneutes Rendern der Bibliothek. Startseitenwidmung: Für Jasmin.
+
+VERSION 1.3: Neun Bibliotheksbereiche, zusätzliche Unterordner und globale Suche. bibliothek.json enthält den aktualisierbaren Datenbestand. Beim Online-Start wird diese Datei geprüft und lokal gespeichert. Für Erweiterungen version erhöhen, neue Zitate ausschließlich anhängen (alte Einträge und Reihenfolge unverändert lassen), Autoren ergänzen und Kategorien pflegen. Die mitgelieferten JS-Dateien sind die lokale Grundbibliothek und erlauben Start per Doppelklick. Änderungen an bibliothek.json werden über HTTP/HTTPS geladen, nicht per file://. Bibliothek bleibt bei Netzfehlern auf letztem gültigen lokalen Stand. Keine Garantie gegen Browser-Datenlöschung. Inhalt weiterhin 57 Profile / 104 Zitate; Kategorien redaktionell zugeordnet.
